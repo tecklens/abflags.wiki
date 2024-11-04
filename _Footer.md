@@ -1,1 +1,1 @@
-Made by [dieptv1999](https://github.com/dieptv1999)
+Created by [dieptv1999](https://github.com/dieptv1999)
