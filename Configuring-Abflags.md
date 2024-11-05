@@ -6,42 +6,43 @@
 
 In order for the Abflags server to operate, you need a running database and details to connect to it.
 
-The available options are listed in the table below. The "property name" column below gives the name of the property on the Abflags options TypeORM module.
+The available options are listed in the table below. We use [typeorm](http://typeorm.io/) to connect to your database.
 
 <table>
   <tr>
-    <th>Company</th>
-    <th>Contact</th>
-    <th>Country</th>
+    <th>Environment variable</th>
+    <th>Default value</th>
+    <th>Description</th>
   </tr>
   <tr>
-    <td>Alfreds Futterkiste</td>
-    <td>Maria Anders</td>
-    <td>Germany</td>
+    <td>MYSQL_HOST</td>
+    <td>127.0.0.1</td>
+    <td>The database host</td>
   </tr>
   <tr>
-    <td>Centro comercial Moctezuma</td>
-    <td>Francisco Chang</td>
-    <td>Mexico</td>
+    <td>MYSQL_PORT</td>
+    <td>3306</td>
+    <td>The database port</td>
   </tr>
   <tr>
-    <td>Ernst Handel</td>
-    <td>Roland Mendel</td>
-    <td>Austria</td>
+    <td>MYSQL_USER</td>
+    <td>abflags</td>
+    <td>The database username</td>
   </tr>
   <tr>
-    <td>Island Trading</td>
-    <td>Helen Bennett</td>
-    <td>UK</td>
+    <td>MYSQL_PASS</td>
+    <td>abflags</td>
+    <td>The database password</td>
   </tr>
   <tr>
-    <td>Laughing Bacchus Winecellars</td>
-    <td>Yoshi Tannamuri</td>
-    <td>Canada</td>
-  </tr>
-  <tr>
-    <td>Magazzini Alimentari Riuniti</td>
-    <td>Giovanni Rovelli</td>
-    <td>Italy</td>
+    <td>MYSQL_DB</td>
+    <td>abflags</td>
+    <td>The name of the database</td>
   </tr>
 </table>
+
+After this, we will provide detailed instructions on how to create users and databases, and how to grant user permissions to run Abflags.
+- Create user:
+
+
+
