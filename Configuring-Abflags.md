@@ -55,6 +55,8 @@ GRANT SELECT, UPDATE, INSERT, DELETE, INSERT, DROP, TRIGGER, CREATE, ALTER, INDE
 ### Redis
 
 `REDIS_URI`: uri for cache api, ex: redis://127.0.0.1:6379
+
 `REDIS_HOST`: the redis host
+
 `REDIS_PORT`: the redis port
 
