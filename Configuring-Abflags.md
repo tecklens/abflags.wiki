@@ -44,5 +44,17 @@ The available options are listed in the table below. We use [typeorm](http://typ
 After this, we will provide detailed instructions on how to create users and databases, and how to grant user permissions to run Abflags.
 - Create user:
 
+```sql
+create user 'abflags'@'%' identified by '<password>';
+```
+- Grant permissions:
+```sql
+GRANT SELECT, UPDATE, INSERT, DELETE, INSERT, DROP, TRIGGER, CREATE, ALTER, INDEX ON abflags.* TO 'abflags'@'%';
+```
 
+### Redis
+
+`REDIS_URI`: uri for cache api, ex: redis://127.0.0.1:6379
+`REDIS_HOST`: the redis host
+`REDIS_PORT`: the redis port
 
