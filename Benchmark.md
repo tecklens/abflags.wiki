@@ -9,6 +9,8 @@ curl --location 'http://localhost:3232/ab/v1/feature/frontend?appName=test&envir
 
 > We measure the performance of the system using JMeter
 
+Machine: 4GB - 2vCPU
+
 ```
 Requests      [total, rate]            16000, 800req/s - 10 seconds continuously
 Duration      [total]                  10s
